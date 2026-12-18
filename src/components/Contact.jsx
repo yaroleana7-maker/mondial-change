@@ -1,0 +1,18 @@
+function Contact() {
+  return (
+    <section id="contact" className="contact">
+      <h2>Contactez-nous</h2>
+      <p>Une question, un projet de voyage ? Écrivez-nous, nous vous répondons rapidement.</p>
+      <a
+        className="hero-button"
+        href="https://wa.me/226XXXXXXXX"
+        target="_blank"
+        rel="noreferrer"
+      >
+        Écrire sur WhatsApp
+      </a>
+    </section>
+  )
+}
+
+export default Contact
