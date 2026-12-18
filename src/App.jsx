@@ -1,19 +1,19 @@
+import { Routes, Route } from 'react-router-dom'
 import Header from './components/Header'
-import Hero from './components/Hero'
-import Services from './components/Services'
-import Pourquoi from './components/Pourquoi'
 import Footer from './components/Footer'
+import Home from './pages/Home'
+import Connexion from './pages/Connexion'
 import './App.css'
-import Contact from './components/Contact'
 
 function App() {
   return (
     <>
       <Header />
-      <Hero />
-      <Services />
-      <Pourquoi/>
-      <Contact/>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/connexion" element={<Connexion />} />
+      </Routes>
+      <Footer />
     </>
   )
 }
