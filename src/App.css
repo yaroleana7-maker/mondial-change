@@ -168,3 +168,17 @@
 .logo-link {
   text-decoration: none;
 }
+.erreur {
+  color: #c0392b;
+  margin: 0 0 12px;
+}
+
+.auth-lien {
+  text-align: center;
+  margin-top: 24px;
+}
+
+.auth-lien a {
+  color: #0a1f44;
+  font-weight: bold;
+}

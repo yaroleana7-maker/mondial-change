@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 
 function Connexion() {
   const [email, setEmail] = useState('')
@@ -31,6 +32,9 @@ function Connexion() {
 
         <button type="submit" className="hero-button">Se connecter</button>
       </form>
+      <p className="auth-lien">
+  Pas encore de compte ? <Link to="/inscription">S'inscrire</Link>
+</p>
     </section>
   )
 }

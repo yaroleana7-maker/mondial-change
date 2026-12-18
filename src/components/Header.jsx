@@ -11,6 +11,7 @@ function Header() {
         <a href="/#pourquoi">Pourquoi nous choisir</a>
         <a href="/#contact">Contact</a>
         <Link to="/connexion">Connexion</Link>
+        <Link to="/inscription">Inscription</Link>
       </nav>
     </header>
   )
